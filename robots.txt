@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: Uncomment and add your production domain sitemap URL here

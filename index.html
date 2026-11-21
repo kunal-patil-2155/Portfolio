@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kunal Patil — BCA Developer | Software & Web Application Development</title>
+    <meta name="description" content="Portfolio of Kunal Patil, BCA Developer specializing in software and web application development. Building practical enterprise management systems, local-first PWAs, and developer tools.">
+    <meta name="theme-color" content="#08090b">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/icons/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/icons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/icons/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/icons/apple-touch-icon.png">
+    
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/utilities.css">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Kunal Patil — BCA Developer | Software & Web Application Development">
+    <meta property="og:description" content="Building useful software. Exploring better ways to solve problems. Practical web applications, enterprise systems, and developer tools.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Kunal Patil — BCA Developer | Software & Web Application Development">
+    <meta name="twitter:description" content="Portfolio of Kunal Patil, BCA Developer specializing in software and web application development. Building practical enterprise management systems, local-first PWAs, and developer tools.">
+
+    <!-- Theme Initialization -->
+    <script>
+        (function() {
+            try {
+                var saved = localStorage.getItem('theme');
+                var THEMES = ['dark', 'light', 'system'];
+                if (!saved || !THEMES.includes(saved)) saved = 'system';
+                var active = saved;
+                if (saved === 'system') {
+                    active = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+                }
+                document.documentElement.setAttribute('data-theme', active);
+            } catch (e) {}
+        })();
+    </script>
+</head>
+<body>
+    <!-- Primary Navigation -->
+    <header id="site-header">
+        <div class="container nav-container">
+            <a href="#home" class="brand-monogram mono">
+                <span class="brand-bracket">[</span><span class="brand-initials">KP</span><span class="brand-bracket">]</span>
+                <span class="brand-tagline mono">SYS.DEV</span>
+            </a>
+            
+            <nav class="nav-links" id="primary-navigation" aria-label="Main Navigation">
+                <a href="#home" class="nav-link active">HOME</a>
+                <a href="#work" class="nav-link">WORK</a>
+                <a href="#about" class="nav-link">ABOUT</a>
+                <a href="#skills" class="nav-link">SKILLS</a>
+                <a href="#journey" class="nav-link">JOURNEY</a>
+                <a href="#contact" class="nav-link">CONTACT</a>
+                
+                <a href="assets/resume/Kunal_Patil_Resume.pdf" target="_blank" rel="noopener noreferrer" data-social="resume" class="nav-link resume-nav-link text-accent">RESUME</a>
+                
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Color Theme">
+                    <!-- Dynamic SVG icon injected via theme.js -->
+                </button>
+            </nav>
+            
+            <button class="mobile-menu-btn" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle Mobile Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- 01 — HERO SECTION -->
+        <section id="home" class="hero-section container">
+            <div class="hero-grid">
+                <div class="hero-content-column">
+                    <div class="hero-badge-row hero-anim-1">
+                        <span class="hero-badge mono">
+                            <img src="assets/images/profile/profile-photo.webp" alt="Kunal Patil" class="hero-avatar-mini" width="20" height="20">
+                            <span class="status-dot status-practical"></span>
+                            BCA DEVELOPER &bull; KBCNMU 2025–PRES.
+                        </span>
+                        <span class="hero-serial mono">ENGINEERING // 001</span>
+                    </div>
+
+                    <h1 class="hero-title hero-anim-2">
+                        Building useful software.<br>
+                        <span class="text-gradient-amber">Exploring better ways</span><br>
+                        to solve problems.
+                    </h1>
+
+                    <p class="hero-lead hero-anim-3">
+                        I'm a BCA developer focused on building practical web applications, management systems, and developer tools. I learn by building, experimenting, and improving real software projects.
+                    </p>
+
+                    <div class="hero-cta-group hero-anim-4">
+                        <a href="#work" class="btn btn-primary">
+                            <span>Explore Selected Work</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                        </a>
+                        <a href="#about" class="btn btn-secondary">
+                            <span>About My Approach</span>
+                        </a>
+                        <a href="assets/resume/Kunal_Patil_Resume.pdf" data-social="resume" target="_blank" rel="noopener noreferrer" class="btn btn-tertiary">
+                            <span>RESUME</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-footer-bar hero-anim-5">
+                        <div class="hero-social-block">
+                            <span class="mono text-xs text-muted">VERIFIED CHANNELS:</span>
+                            <div class="flex gap-xs items-center" id="hero-socials">
+                                <a target="_blank" rel="noopener noreferrer" class="social-pill-link" aria-label="Kunal Patil GitHub Profile" data-social="github" style="display:none;">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                    <span class="mono">github.com/kunal-patil-2155</span>
+                                </a>
+                                <a target="_blank" rel="noopener noreferrer" class="social-pill-link" aria-label="LinkedIn" data-social="linkedin" style="display:none;">
+                                    <span class="mono">LinkedIn</span>
+                                </a>
+                                <a class="social-pill-link" aria-label="Email" data-social="email" style="display:none;">
+                                    <span class="mono">Email</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual-column hero-anim-blueprint">
+                    <div class="hero-architectural-panel">
+                        <div class="architectural-blueprint-header mono">
+                            <span>ARCHITECTURAL SPECIFICATION</span>
+                            <span class="text-accent">V5.0 // REV-2026</span>
+                        </div>
+                        
+                        <div class="blueprint-graphic-canvas">
+                            <svg class="blueprint-svg" viewBox="0 0 440 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <pattern id="grid-pattern" width="20" height="20" patternUnits="userSpaceOnUse">
+                                        <path d="M 20 0 L 0 0 0 20" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.15" />
+                                    </pattern>
+                                    <linearGradient id="blueprint-accent" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="var(--accent-primary)" stop-opacity="0.8"/>
+                                        <stop offset="100%" stop-color="var(--accent-primary)" stop-opacity="0.1"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#grid-pattern)" />
+                                
+                                <!-- Core Architecture Modules -->
+                                <g class="blueprint-nodes">
+                                    <!-- Node 1: Full-Stack Enterprise (ImperialStay) -->
+                                    <rect x="30" y="30" width="170" height="90" rx="4" class="bp-box bp-box-active" />
+                                    <text x="45" y="55" class="bp-text bp-mono-title">01 // ENTERPRISE ERP</text>
+                                    <text x="45" y="75" class="bp-text bp-mono-sub">React 18 &bull; Node &bull; Mongo</text>
+                                    <text x="45" y="95" class="bp-text bp-mono-meta">ImperialStay &bull; RBAC</text>
+
+                                    <!-- Node 2: Local-First PWA (Ledgexia) -->
+                                    <rect x="240" y="30" width="170" height="90" rx="4" class="bp-box" />
+                                    <text x="255" y="55" class="bp-text bp-mono-title">02 // LOCAL-FIRST PWA</text>
+                                    <text x="255" y="75" class="bp-text bp-mono-sub">IndexedDB &bull; Service Worker</text>
+                                    <text x="255" y="95" class="bp-text bp-mono-meta">Ledgexia &bull; Privacy Core</text>
+
+                                    <!-- Connecting Busses -->
+                                    <path d="M 115 120 L 115 170 L 220 170" class="bp-wire" />
+                                    <path d="M 325 120 L 325 170 L 220 170" class="bp-wire" />
+
+                                    <!-- Central Routing Bus -->
+                                    <circle cx="220" cy="170" r="6" fill="var(--accent-primary)" />
+                                    <path d="M 220 176 L 220 220" class="bp-wire bp-wire-accent" />
+
+                                    <!-- Node 3: Academic Field Study (Smart Coaching) -->
+                                    <rect x="90" y="220" width="260" height="100" rx="4" class="bp-box" />
+                                    <text x="110" y="248" class="bp-text bp-mono-title">03 // FIELD STUDY SYSTEM</text>
+                                    <text x="110" y="270" class="bp-text bp-mono-sub">Agrawal Classes &bull; Chalisgaon</text>
+                                    <text x="110" y="292" class="bp-text bp-mono-meta">Firebase Auth &bull; Firestore NoSQL</text>
+                                </g>
+                                
+                                <!-- Technical Telemetry Overlay -->
+                                <text x="30" y="355" class="bp-footer-mono">CORE: JAVASCRIPT &bull; REACT &bull; NODE &bull; MONGO &bull; FIREBASE &bull; INDEXEDDB</text>
+                            </svg>
+                        </div>
+                        
+                        <div class="architectural-metrics-row mono">
+                            <div class="metric-block">
+                                <span class="metric-label">PARADIGM</span>
+                                <span class="metric-value">PRACTICAL BUILD</span>
+                            </div>
+                            <div class="metric-block">
+                                <span class="metric-label">SYSTEMS</span>
+                                <span class="metric-value">FULL-STACK &bull; PWA</span>
+                            </div>
+                            <div class="metric-block">
+                                <span class="metric-label">STATUS</span>
+                                <span class="metric-value text-accent">ACTIVE DEV</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 — SELECTED WORK -->
+        <section id="work" class="selected-work-section container">
+            <div class="section-heading-row reveal">
+                <div>
+                    <span class="mono text-xs text-accent section-index">02 // PORTFOLIO LINEUP</span>
+                    <h2 class="section-title">Selected Work</h2>
+                </div>
+                <p class="section-lead-text">
+                    Three primary systems representing enterprise web architecture, client-side data persistence, and real-world administrative workflow transformation.
+                </p>
+            </div>
+
+            <div class="project-filters reveal">
+                <button class="filter-btn active" data-filter="ALL" aria-pressed="true">ALL (3)</button>
+                <button class="filter-btn" data-filter="ENTERPRISE" aria-pressed="false">ENTERPRISE ERP</button>
+                <button class="filter-btn" data-filter="FINTECH" aria-pressed="false">FINTECH / PWA</button>
+                <button class="filter-btn" data-filter="FIELD PROJECT" aria-pressed="false">BCA FIELD PROJECT</button>
+            </div>
+
+            <div id="projects-grid" class="projects-showcase-container">
+                <!-- Dynamically injected via js/projects.js -->
+            </div>
+        </section>
+
+        <!-- 03 — ABOUT ME -->
+        <section id="about" class="about-section container">
+            <div class="about-grid">
+                <div class="about-main-column reveal">
+                    <span class="mono text-xs text-accent section-index">03 // DEVELOPER PROFILE</span>
+                    <h2 class="section-title">About Me</h2>
+
+                    <div class="about-prose">
+                        <p class="prose-highlight">
+                            I am a Bachelor of Computer Applications (BCA) student at Kavayitri Bahinabai Chaudhari North Maharashtra University (KBCNMU), currently developing practical software and full-stack web applications.
+                        </p>
+                        <p>
+                            My approach to software engineering is grounded in <strong>learning through practical implementation</strong>. Rather than focusing solely on conceptual theory, I test my understanding by constructing complete systems from scratch—architecting data models, building secure authentication lifecycles, and engineering interfaces tailored to real operational requirements.
+                        </p>
+                        <p>
+                            My recent development work spans multiple engineering disciplines: full-stack enterprise web platforms (<a href="#work" class="inline-link">ImperialStay ERP</a>), local-first Progressive Web Applications with browser database persistence (<a href="#work" class="inline-link">Ledgexia</a>), academic workflow digitization for institutional clients (<a href="#work" class="inline-link">Smart Coaching Class Management System</a>), and agentic tool integrations developed for developer operations (<a href="#journey" class="inline-link">ProjectPilot AI</a>).
+                        </p>
+                    </div>
+
+                    <div class="about-pillars-grid">
+                        <div class="pillar-card">
+                            <span class="pillar-num mono text-accent">01</span>
+                            <h3 class="pillar-title">Pragmatic Architecture</h3>
+                            <p class="pillar-desc">Choosing web technologies that genuinely fit the problem—whether that means pure Vanilla JS with zero build overhead, or a reactive React/Node enterprise stack.</p>
+                        </div>
+                        <div class="pillar-card">
+                            <span class="pillar-num mono text-accent">02</span>
+                            <h3 class="pillar-title">Real-World Utility</h3>
+                            <p class="pillar-desc">Designing systems around genuine workflows—such as digitizing coaching-center manual records or giving users complete offline control over financial data.</p>
+                        </div>
+                        <div class="pillar-card">
+                            <span class="pillar-num mono text-accent">03</span>
+                            <h3 class="pillar-title">Continuous Verification</h3>
+                            <p class="pillar-desc">Validating software through structured testing, clear boundary separation, and transparent reporting between built, in-development, and planned states.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-sidebar-column reveal reveal-delay-1">
+                    <div class="about-dossier-card">
+                        <div class="dossier-header mono">
+                            <span>DEVELOPER DOSSIER</span>
+                            <span class="text-accent">CONFIRMED</span>
+                        </div>
+                        
+                        <div class="dossier-photo-container">
+                            <div class="dossier-photo-backdrop" aria-hidden="true"></div>
+                            <picture class="dossier-photo-foreground">
+                                <source srcset="assets/images/profile/profile-photo.webp" type="image/webp">
+                                <img src="assets/images/profile/profile-photo.jpg" 
+                                     alt="Complete portrait photograph of Kunal Patil, BCA Full-Stack Developer" 
+                                     class="dossier-profile-photo"
+                                     width="800"
+                                     height="985"
+                                     loading="lazy"
+                                     decoding="async">
+                            </picture>
+                            <div class="dossier-photo-overlay">
+                                <div class="dossier-photo-tag mono">
+                                    <span class="status-dot status-hands-on"></span>
+                                    <span>CONFIRMED IDENTITY &bull; KUNAL PATIL</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dossier-items">
+                            <div class="dossier-item">
+                                <span class="dossier-label mono">NAME</span>
+                                <span class="dossier-val font-medium">Kunal Patil</span>
+                            </div>
+                            <div class="dossier-item">
+                                <span class="dossier-label mono">ROLE</span>
+                                <span class="dossier-val">BCA Developer &bull; Software & Web Application Development</span>
+                            </div>
+                            <div class="dossier-item">
+                                <span class="dossier-label mono">ACADEMIC BASE</span>
+                                <span class="dossier-val">KBCNMU (Bachelor of Computer Applications, 2025–Pres.)</span>
+                            </div>
+                            <div class="dossier-item">
+                                <span class="dossier-label mono">PRIMARY FOCUS</span>
+                                <span class="dossier-val">Full-Stack Development, Web Applications, Management Systems, Developer Tools</span>
+                            </div>
+                            <div class="dossier-item">
+                                <span class="dossier-label mono">DEVELOPMENT LOCALE</span>
+                                <span class="dossier-val">Maharashtra, India</span>
+                            </div>
+                            <div class="dossier-item">
+                                <span class="dossier-label mono">GITHUB PROFILE</span>
+                                <span class="dossier-val">
+                                    <a href="https://github.com/kunal-patil-2155" target="_blank" rel="noopener noreferrer" class="external-text-link mono">
+                                        kunal-patil-2155 &nearr;
+                                    </a>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="dossier-footer mono">
+                            <span>STATUS: ACTIVE ENROLLMENT &bull; OPEN TO TECH DISCUSSIONS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 — TECHNICAL SKILLS -->
+        <section id="skills" class="skills-section container">
+            <div class="section-heading-row reveal">
+                <div>
+                    <span class="mono text-xs text-accent section-index">04 // CAPABILITY INVENTORY</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                </div>
+                <p class="section-lead-text">
+                    A project-grounded technical inventory categorized by evidence from actual source code implementation, coursework, and ongoing engineering development.
+                </p>
+            </div>
+
+            <div class="skills-legend-bar reveal">
+                <span class="mono text-xs text-muted">EVIDENCE CLASSIFICATION:</span>
+                <div class="legend-items">
+                    <span class="status-indicator status-hands-on">
+                        <span class="status-dot"></span>
+                        <span class="status-label">Hands-on (Used in Projects)</span>
+                    </span>
+                    <span class="status-indicator status-academic">
+                        <span class="status-dot"></span>
+                        <span class="status-label">Academic Knowledge (Coursework)</span>
+                    </span>
+                    <span class="status-indicator status-learning">
+                        <span class="status-dot"></span>
+                        <span class="status-label">Currently Learning (Active Dev)</span>
+                    </span>
+                </div>
+            </div>
+
+            <div id="skills-container" class="skills-domains-grid">
+                <!-- Dynamically injected via js/skills-render.js -->
+            </div>
+        </section>
+
+        <!-- 05 — ENGINEERING JOURNEY -->
+        <section id="journey" class="journey-section container">
+            <div class="section-heading-row reveal">
+                <div>
+                    <span class="mono text-xs text-accent section-index">05 // CHRONOLOGY & MILESTONES</span>
+                    <h2 class="section-title">Engineering Journey</h2>
+                </div>
+                <p class="section-lead-text">
+                    Key development milestones, academic coursework, hackathon participation, and field project implementations.
+                </p>
+            </div>
+
+            <div class="journey-timeline-container reveal">
+                <div class="timeline-stream">
+                    <!-- Milestone 1 -->
+                    <div class="timeline-milestone reveal">
+                        <div class="milestone-badge mono">2025 &mdash; PRESENT</div>
+                        <div class="milestone-node"></div>
+                        <div class="milestone-content">
+                            <span class="milestone-domain mono text-accent">ACADEMIC FOUNDATION</span>
+                            <h3 class="milestone-title">Bachelor of Computer Applications (BCA) &bull; KBCNMU</h3>
+                            <p class="milestone-desc">
+                                Enrolled in the formal BCA program at Kavayitri Bahinabai Chaudhari North Maharashtra University. Building structured computer science foundations in Programming Fundamentals (C++), Object-Oriented Design, Relational Database Management Systems (SQL), Operating Systems, and Data Structures & Algorithms.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 2 -->
+                    <div class="timeline-milestone reveal reveal-delay-1">
+                        <div class="milestone-badge mono">2026</div>
+                        <div class="milestone-node"></div>
+                        <div class="milestone-content">
+                            <span class="milestone-domain mono text-accent">FIELD ENGINEERING</span>
+                            <h3 class="milestone-title">Agrawal Classes Field Study &bull; Smart Coaching System</h3>
+                            <p class="milestone-desc">
+                                Conducted an on-site operational study of Agrawal Classes at Ganesh Complex, Chalisgaon. Analyzed real-world educational management problems (scattered Excel rosters, manual fee receipts, WhatsApp broadcasts) and engineered a centralized Single Page Application prototype utilizing Firebase Authentication and Cloud Firestore NoSQL collections.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 3 -->
+                    <div class="timeline-milestone reveal reveal-delay-2">
+                        <div class="milestone-badge mono">2026</div>
+                        <div class="milestone-node"></div>
+                        <div class="milestone-content">
+                            <span class="milestone-domain mono text-accent">DEVELOPER OPERATIONS</span>
+                            <h3 class="milestone-title">ProjectPilot AI &bull; Amazon Developer Hackathon 2026</h3>
+                            <p class="milestone-desc">
+                                Engineered ProjectPilot AI, an autonomous personal project operations assistant built for the Amazon Developer Hackathon 2026. Implemented Model Context Protocol (MCP) server endpoints, input validation schemas using Zod, and automated test harnesses using Node's native test runner (`node --test`).
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 4 -->
+                    <div class="timeline-milestone reveal reveal-delay-3">
+                        <div class="milestone-badge mono">2026 &mdash; ACTIVE</div>
+                        <div class="milestone-node"></div>
+                        <div class="milestone-content">
+                            <span class="milestone-domain mono text-accent">FULL-STACK & LOCAL-FIRST</span>
+                            <h3 class="milestone-title">Enterprise & PWA Development &bull; ImperialStay & Ledgexia</h3>
+                            <p class="milestone-desc">
+                                Continuing iterative development of ImperialStay ERP (React 18, Vite, Express, MongoDB, and Socket.IO real-time alerts) alongside Ledgexia, a privacy-first personal finance intelligence application utilizing client-side IndexedDB persistence, Service Workers, and automated interaction verification scripts.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 — CONTACT -->
+        <section id="contact" class="contact-section container">
+            <div class="contact-grid">
+                <div class="contact-info-column reveal">
+                    <span class="mono text-xs text-accent section-index">06 // GET IN TOUCH</span>
+                    <h2 class="section-title">Let's Connect.</h2>
+                    <p class="contact-lead-text">
+                        Currently balancing BCA coursework with active software development projects. Always open to discussing technical architecture, web development, open-source projects, or collaboration opportunities.
+                    </p>
+
+                    <div class="contact-methods-box">
+                        <div class="contact-method-entry">
+                            <span class="mono text-xs text-muted">VERIFIED GITHUB:</span>
+                            <a href="https://github.com/kunal-patil-2155" target="_blank" rel="noopener noreferrer" class="contact-verified-link mono">
+                                github.com/kunal-patil-2155 &nearr;
+                            </a>
+                        </div>
+                        
+                        <div class="contact-method-entry" data-social-container="linkedin" style="display:none;">
+                            <span class="mono text-xs text-muted">LINKEDIN:</span>
+                            <a data-social="linkedin" target="_blank" rel="noopener noreferrer" class="contact-verified-link mono">
+                                Profile &nearr;
+                            </a>
+                        </div>
+
+                        <div class="contact-method-entry" data-social-container="email" style="display:none;">
+                            <span class="mono text-xs text-muted">EMAIL DIRECT:</span>
+                            <a data-social="email" class="contact-verified-link mono">
+                                Direct Message
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-note-card mono text-xs">
+                        <span class="text-accent">&bull;</span>
+                        <span>All project repositories, commits, and experiments are maintained on GitHub.</span>
+                    </div>
+                </div>
+
+                <div class="contact-form-column reveal reveal-delay-1">
+                    <div class="contact-form-card">
+                        <div class="form-header-bar mono">
+                            <span>TRANSMIT MESSAGE</span>
+                            <span class="text-muted">CLIENT FORM</span>
+                        </div>
+
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label class="form-label mono text-xs" for="name">YOUR NAME</label>
+                                <input type="text" id="name" name="name" class="form-control" required placeholder="e.g. Alex Morgan" autocomplete="name">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label mono text-xs" for="email">YOUR EMAIL</label>
+                                <input type="email" id="email" name="email" class="form-control" required placeholder="alex@domain.com" autocomplete="email">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label mono text-xs" for="message">MESSAGE / TOPIC</label>
+                                <textarea id="message" name="message" class="form-control" rows="5" required placeholder="Discussing web architecture, project collaboration, or technical feedback..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-full">
+                                <span>Send Transmission</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Global Footer -->
+    <footer id="site-footer">
+        <div class="container footer-content-grid">
+            <div class="footer-identity-block">
+                <a href="#home" class="brand-monogram mono mb-2 block">
+                    <span class="brand-bracket">[</span><span class="brand-initials">KP</span><span class="brand-bracket">]</span>
+                    <span class="brand-tagline mono">SYS.DEV</span>
+                </a>
+                <p class="footer-bio-text">
+                    <strong>Kunal Patil</strong> &bull; BCA Developer | Software & Web Application Development.<br>
+                    Building practical software and exploring better ways to solve problems.
+                </p>
+                <p class="mono text-xs text-muted mt-2">
+                    KBCNMU (2025–Present) &bull; Maharashtra, India
+                </p>
+            </div>
+
+            <div class="footer-links-block">
+                <h3 class="mono text-xs text-muted uppercase mb-3">Sections</h3>
+                <ul class="footer-nav-list">
+                    <li><a href="#home" class="footer-nav-link mono">01 // Home</a></li>
+                    <li><a href="#work" class="footer-nav-link mono">02 // Selected Work</a></li>
+                    <li><a href="#about" class="footer-nav-link mono">03 // About Me</a></li>
+                    <li><a href="#skills" class="footer-nav-link mono">04 // Technical Skills</a></li>
+                    <li><a href="#journey" class="footer-nav-link mono">05 // Journey</a></li>
+                    <li><a href="#contact" class="footer-nav-link mono">06 // Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-block">
+                <h3 class="mono text-xs text-muted uppercase mb-3">Connect</h3>
+                <ul class="footer-nav-list">
+                    <li>
+                        <a href="https://github.com/kunal-patil-2155" target="_blank" rel="noopener noreferrer" class="footer-nav-link mono">
+                            GitHub &nearr;
+                        </a>
+                    </li>
+                    <li data-social-container="linkedin" style="display:none;">
+                        <a data-social="linkedin" target="_blank" rel="noopener noreferrer" class="footer-nav-link mono">
+                            LinkedIn &nearr;
+                        </a>
+                    </li>
+                    <li data-social-container="email" style="display:none;">
+                        <a data-social="email" class="footer-nav-link mono">
+                            Email
+                        </a>
+                    </li>
+                    <li>
+                        <a href="assets/resume/Kunal_Patil_Resume.pdf" data-social="resume" target="_blank" rel="noopener noreferrer" class="footer-nav-link mono text-muted">
+                            Resume
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-links-block">
+                <h3 class="mono text-xs text-muted uppercase mb-3">System Meta</h3>
+                <p class="mono text-xs text-muted mb-2">ENGINEERING / 001</p>
+                <p class="mono text-xs text-muted mb-2">HTML5 &bull; CSS3 &bull; VANILLA ESM</p>
+                <p class="mono text-xs text-muted">ZERO THIRD-PARTY TRACKING</p>
+            </div>
+        </div>
+
+        <div class="container footer-baseline-bar">
+            <p class="mono text-xs text-muted">&copy; 2026 Kunal Patil. All rights reserved.</p>
+            <p class="mono text-xs text-muted">V5.0.5 // VERIFIED RELEASE</p>
+        </div>
+    </footer>
+
+    <!-- Case Study Modal Dialog -->
+    <div class="modal-overlay" id="case-study-modal" aria-hidden="true">
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+            <button class="modal-close" aria-label="Close Case Study Modal" id="modal-close-btn">&times;</button>
+            <div class="modal-content" id="modal-dynamic-content" tabindex="0" role="region" aria-label="Case Study Content">
+                <!-- Dynamically populated via js/modal.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Script Entry Point -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

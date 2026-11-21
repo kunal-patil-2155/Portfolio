@@ -1,0 +1,33 @@
+/* utilities.css — Layout, Margin & Typography Helpers */
+
+.mt-2 { margin-top: var(--space-2xs); }
+.mt-4 { margin-top: var(--space-sm); }
+.mt-auto { margin-top: auto; }
+
+.mb-1 { margin-bottom: 0.25rem; }
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-3 { margin-bottom: 0.75rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+.mb-8 { margin-bottom: 2rem; }
+
+.block { display: block; }
+.w-full { width: 100%; }
+
+.text-xs { font-size: 0.75rem; }
+.text-sm { font-size: 0.875rem; }
+.text-base { font-size: 1rem; }
+.text-lg { font-size: 1.125rem; }
+.text-xl { font-size: 1.25rem; }
+
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+
+.uppercase { text-transform: uppercase; }
+.text-center { text-align: center; }
+
+.mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
