@@ -115,32 +115,32 @@ export const projects = [
     },
     {
         id: "smart-coaching-class",
-        title: "Smart Coaching Class Management System",
-        category: "Education Management / BCA Field Project",
+        title: "Smart Class Hub",
+        category: "Education Management / Full-Stack Web Application",
         status: "In Development",
-        tagline: "Digital workflow transformation for real-world coaching.",
-        shortDescription: "A centralized digital management system designed around the operational workflow of Agrawal Classes (Chalisgaon) to replace scattered Excel sheets, WhatsApp broadcasts, and paper-based tracking.",
+        tagline: "One connected platform for coaching class management.",
+        shortDescription: "A web-based coaching class management platform that centralizes student records, academic configuration, authentication, and student-facing workflows through dedicated Owner and Student experiences.",
         technologies: [
             "HTML5",
             "CSS3",
-            "Vanilla JavaScript (ESM)",
+            "Vanilla JavaScript (ES Modules)",
             "Firebase Authentication",
             "Cloud Firestore",
             "NoSQL Data Modeling",
             "Vercel"
         ],
         features: [
-            "Centralized student directory with enrollment status tracking (Built)",
-            "Configurable academic hierarchy: Course → Year → Semester → Batch → Subject (Built)",
-            "Secure Firebase Authentication with explicit role separation (Admin vs Student) (Built)",
-            "Daily attendance marking and student attendance history (In Development)",
-            "Fee payment collection, installment records, and receipt logging (In Development)",
-            "Centralized broadcast announcements and study material distribution (In Development)",
-            "Paper-based test digitization, grading records, and report cards (Planned)"
+            "Firebase Authentication integration with user profile and role resolution (Built)",
+            "Student account registration and account-claiming workflow (Built)",
+            "Owner and Student role recognition with dedicated navigation experiences (Built)",
+            "Dynamic dashboard routing through modular JavaScript page loaders (Built)",
+            "Student directory and academic configuration modules in the application architecture (In Development)",
+            "Daily attendance marking, fee payment tracking, and student attendance history (In Development)",
+            "Broadcast announcements, study material distribution, and test/result workflows (In Development / Planned)"
         ],
         image: "assets/images/projects/smart-coaching-class/Admin Dashboard.png",
         gallery: [
-            { src: "assets/images/projects/smart-coaching-class/Admin Dashboard.png", title: "Admin Dashboard" },
+            { src: "assets/images/projects/smart-coaching-class/Admin Dashboard.png", title: "Owner Dashboard" },
             { src: "assets/images/projects/smart-coaching-class/Academic Configurations.png", title: "Academic Configurations" },
             { src: "assets/images/projects/smart-coaching-class/Attendance.png", title: "Attendance Management" },
             { src: "assets/images/projects/smart-coaching-class/Batches.png", title: "Batch Allocation" },
@@ -150,21 +150,21 @@ export const projects = [
             { src: "assets/images/projects/smart-coaching-class/Student Profile.png", title: "Student Profile Record" },
             { src: "assets/images/projects/smart-coaching-class/Student Test Result.png", title: "Test Results & Evaluation" }
         ],
-        github: "",
-        live: "",
+        github: "https://github.com/kunal-patil-2155/Smart-Coaching-Class-Management-System",
+        live: "https://smartclasshub.vercel.app",
         caseStudy: {
-            overview: "Developed as a formal BCA Field Project, this system digitizes and centralizes the daily administrative and educational workflows of Agrawal Classes, located at Ganesh Complex, Chalisgaon.",
-            problem: "The coaching institute operated on fragmented manual tools: student records, attendance, and fee tracking resided in separate Excel spreadsheets; study materials and schedules were shared via WhatsApp; and test management was handled entirely on paper, causing record loss and administrative overhead.",
-            concept: "Design a centralized web application tailored precisely to the institute's organizational hierarchy and daily operational procedures.",
-            solution: "A responsive Single Page Application built with modern HTML5, CSS3, and JavaScript ES Modules, backed by Firebase Authentication and Cloud Firestore for real-time data persistence.",
-            architecture: "SPA architecture communicating directly with Cloud Firestore. Explicit role separation enforced via Firebase Authentication and Firestore Security Rules restricts access between administrative staff and enrolled students.",
-            uiux: "Administrative interface optimized for quick student search, batch filtering, tabular fee records, and clear callouts for pending student dues.",
-            development: "Began with field workflow research at the coaching center, mapped manual processes to a relational NoSQL schema, and implemented the core authentication, academic hierarchy, and student directory modules.",
-            challenges: "Designing a flexible academic data structure that supports diverse multi-course coaching curricula (different years, semesters, overlapping batches, and subject combinations).",
-            solutions: "Modeled a flexible hierarchical Firestore structure where batches dynamically link to courses and subjects, allowing custom schedules without database schema modifications.",
-            testing: "Manual validation of authentication state persistence, role boundary enforcement, and cross-device responsive layout testing across mobile and desktop displays.",
-            technologies: "HTML5, CSS3, Vanilla JavaScript (ES Modules), Firebase Auth, Cloud Firestore NoSQL Database.",
-            future: "Complete integration of fee receipt PDF generation, automated attendance shortfall alerts, and full deployment for institutional operations."
+            overview: "Smart Class Hub is a web-based coaching class management platform designed to digitize and centralize daily operational and academic workflows for coaching institutes through a unified Owner and Student operating model.",
+            problem: "Coaching institutes often rely on fragmented manual tools—separate spreadsheets for student records, attendance, and fees, messaging apps for schedules and announcements, and paper-based test tracking—leading to record loss and administrative overhead.",
+            concept: "Design a centralized web application around a two-role operating model (Owner and Student), where the Owner role unifies all management and teaching capabilities while students access a dedicated self-service portal.",
+            solution: "A Single Page Application built with HTML5, CSS3, and Vanilla JavaScript ES Modules, integrated with Firebase Authentication and Cloud Firestore for cloud-backed data persistence and deployed on Vercel.",
+            architecture: "Modular JavaScript SPA architecture with dynamic page-module loading for dashboard routing. Firebase Authentication handles sign-in and student account claiming, while Cloud Firestore stores user profiles, academic configurations, and student records. Role-based access is implemented in the application layer, with Firestore security rules alignment still in progress.",
+            uiux: "Role-tailored navigation and dashboard layouts: an Owner workspace for managing academic configurations, batches, and student records, paired with a Student-facing experience for viewing profiles, attendance, and academic updates.",
+            development: "Implemented core authentication, user profile and role resolution (Owner and Student), student account-claiming, and dynamic module routing, while continuing active development on attendance, fee, test, and announcement workflows.",
+            challenges: "Modeling a flexible academic hierarchy (courses, years, semesters, batches, and subjects) in Cloud Firestore while keeping role resolution and security rules consistent across Owner and Student workflows.",
+            solutions: "Structured hierarchical Firestore collections linking batches to courses and subjects, and separated Owner and Student navigation/routing in the JavaScript application layer while aligning backend security rules.",
+            testing: "Manual verification of Firebase Authentication flows, Owner/Student role resolution, dynamic dashboard module loading, and responsive layout behavior across desktop and mobile viewports.",
+            technologies: "HTML5, CSS3, Vanilla JavaScript (ES Modules), Firebase Authentication, Cloud Firestore, NoSQL Data Modeling, Vercel.",
+            future: "Complete implementation of attendance, fee tracking, test/result evaluation, and announcement modules, and align deployed Firestore security rules with the Owner and Student role model."
         }
     }
 ];
